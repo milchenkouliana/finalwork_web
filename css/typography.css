@@ -1,0 +1,118 @@
+/* Карточки шрифтов и проба текста */
+
+.font-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 12px;
+}
+
+.font-option {
+    background: transparent;
+    border: 1px solid var(--rule);
+    text-align: left;
+    padding: 12px;
+    min-width: 0;
+    min-height: 127px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.font-option[aria-pressed=true] {
+    border: 2px solid var(--ink);
+    padding: 11px;
+    background: #fffdf6;
+}
+
+.font-option:hover {
+    border-color: var(--ink);
+}
+
+.font-option .letters {
+    font-size: clamp(26px,3vw,39px);
+    line-height: 1.15;
+    letter-spacing: -.04em;
+}
+
+.font-option b {
+    font-size: 12px;
+}
+
+.font-option small {
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.type-tester {
+    margin-top: 24px;
+    border: 1px solid var(--ink);
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+
+.type-controls {
+    padding: 22px;
+    border-right: 1px solid var(--ink);
+    display: grid;
+    align-content: start;
+    gap: 20px;
+}
+
+.type-controls textarea {
+    resize: vertical;
+    min-height: 83px;
+}
+
+.range-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.type-controls input[type=range] {
+    width: 100%;
+    accent-color: var(--ink);
+}
+
+.type-preview {
+    padding: 24px;
+    background: var(--bg);
+    color: var(--fg);
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 22px;
+    min-width: 0;
+}
+
+.type-preview .eyebrow {
+    color: var(--small);
+}
+
+.type-preview-text {
+    font-family: var(--face);
+    font-size: var(--size);
+    line-height: 1.06;
+    letter-spacing: -.04em;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.type-preview .micro {
+    color: var(--small);
+}
+
+/* Каждый образец отображается своим шрифтом */
+.font-option[data-font="0"] .letters { font-family: "Cormorant Garamond", Georgia, serif; }
+.font-option[data-font="1"] .letters { font-family: "Prata", Georgia, serif; }
+.font-option[data-font="2"] .letters { font-family: "Yeseva One", Georgia, serif; }
+.font-option[data-font="3"] .letters { font-family: "Lora", Georgia, serif; }
+.font-option[data-font="4"] .letters { font-family: "Unbounded", Arial, sans-serif; }
+.font-option[data-font="5"] .letters { font-family: "Dela Gothic One", Arial, sans-serif; }
+.font-option[data-font="6"] .letters { font-family: "Oswald", Arial, sans-serif; }
+.font-option[data-font="7"] .letters { font-family: "Onest", Arial, sans-serif; }
+
+.font-option .letters { overflow-wrap: anywhere; }

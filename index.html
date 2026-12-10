@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <title>Между строк | Интерактивный брендбук</title>
+        <link href="https://fonts.googleapis.com" rel="preconnect"/>
+        <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&amp;family=Dela+Gothic+One&amp;family=Lora:wght@400;600;700&amp;family=Onest:wght@400;500;600;700&amp;family=Oswald:wght@400;600;700&amp;family=Prata&amp;family=Unbounded:wght@400;600;700&amp;family=Yeseva+One&amp;display=swap" rel="stylesheet"/>
+        <link href="css/common.css" rel="stylesheet"/>
+        <link href="css/brief.css" rel="stylesheet"/>
+        <link href="css/colors.css" rel="stylesheet"/>
+        <link href="css/typography.css" rel="stylesheet"/>
+        <link href="css/layouts.css" rel="stylesheet"/>
+        <link href="css/responsive.css" rel="stylesheet"/>
+        <link href="css/print.css" rel="stylesheet"/>
+        <meta content="Интерактивный брендбук независимого книжного издательства «Между строк»." name="description"/>
+    </head>
+    <body>
+        <!-- Шапка и навигация -->
+        <header class="masthead">
+            <div class="wrap head">
+                <a aria-label="Между строк, начало" class="wordmark" href="#top">
+                    <span aria-hidden="true" class="mark">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                    <span>
+                        между
+                        <br/>
+                        строк.
+                    </span>
+                </a>
+                <nav aria-label="Разделы брендбука" class="nav">
+                    <a href="#brief">01 О бренде</a>
+                    <a href="#colors">02 Цвет</a>
+                    <a href="#type">03 Шрифт</a>
+                    <a href="#application">04 Макеты</a>
+                </nav>
+                <button class="head-action" id="topPdf" type="button">Печать / PDF ↗</button>
+            </div>
+        </header>
+        <main class="wrap" id="top">
+            <!-- Первый экран -->
+            <div class="edition">
+                <span>Интерактивный брендбук / 2026</span>
+                <span>Издание 01 · Визуальный конструктор</span>
+            </div>
+            <div class="hero">
+                <div class="hero-left">
+                    <div class="eyebrow">Независимое книжное издательство</div>
+                    <h1 class="hero-title brand-name">Между строк</h1>
+                    <div class="hero-bottom">
+                        <span class="slogan brand-slogan">У каждой истории есть свой читатель</span>
+                        <span class="index">01 / 04</span>
+                    </div>
+                </div>
+                <div aria-hidden="true" class="hero-art">
+                    <div class="book second">
+                        <div class="book-top">СЕРИЯ 02 / ПРОЗА</div>
+                        <div class="book-name">
+                            Новая
+                            <br/>
+                            глава
+                        </div>
+                        <div class="book-foot">Читать. Думать. Открывать.</div>
+                    </div>
+                    <div class="book first">
+                        <div class="book-top">НЕЗАВИСИМОЕ ИЗДАНИЕ</div>
+                        <div class="book-name brand-name">Между строк</div>
+                        <div class="book-foot">СЕРИЯ 01 / ЛИТЕРАТУРА</div>
+                    </div>
+                    <div class="art-label">Форма следует за словом.</div>
+                </div>
+            </div>
+            <!-- 01. Бриф и редактирование названия -->
+            <section class="section" id="brief">
+                <div class="section-head">
+                    <div>
+                        <div class="section-number">01 / Бриф</div>
+                        <h2>О бренде</h2>
+                    </div>
+                    <p class="section-intro">Начните с идеи. Измените название и слоган, чтобы собрать собственную версию визуального стиля издательства.</p>
+                </div>
+                <div class="brief-grid">
+                    <div class="brief-story">
+                        <p>Независимое книжное издательство для тех, кто ищет новые истории и открывает новые имена.</p>
+                        <dl class="facts">
+                            <div>
+                                <dt>Аудитория</dt>
+                                <dd>Студенты от 18 до 25 лет</dd>
+                            </div>
+                            <div>
+                                <dt>Цель</dt>
+                                <dd>Знакомить читателей с новыми произведениями и авторами</dd>
+                            </div>
+                            <div>
+                                <dt>Характер</dt>
+                                <dd>Интеллектуальный, смелый, творческий</dd>
+                            </div>
+                        </dl>
+                    </div>
+                    <div class="edit-panel">
+                        <div class="panel-label">
+                            <span>Настройка 01 / Название и слоган</span>
+                            <span>↘</span>
+                        </div>
+                        <div class="fields">
+                            <div class="field">
+                                <label for="brandName">Название бренда</label>
+                                <input aria-describedby="nameError" id="brandName" maxlength="60" required="" type="text" value="Между строк"/>
+                                <span aria-live="polite" class="error" id="nameError"></span>
+                            </div>
+                            <div class="field">
+                                <label for="brandSlogan">Слоган</label>
+                                <input aria-describedby="sloganError" id="brandSlogan" maxlength="120" required="" type="text" value="У каждой истории есть свой читатель"/>
+                                <span aria-live="polite" class="error" id="sloganError"></span>
+                            </div>
+                        </div>
+                        <p class="micro">Изменения сразу появятся на первом экране и в макетах.</p>
+                    </div>
+                </div>
+            </section>
+            <!-- 02. Цветовые палитры -->
+            <section class="section" id="colors">
+                <div class="section-head">
+                    <div>
+                        <div class="section-number">02 / Цвет</div>
+                        <h2>Восемь настроений</h2>
+                    </div>
+                    <p class="section-intro">Цвет задаёт тон истории. Выберите одну из восьми палитр. Все макеты обновятся автоматически.</p>
+                </div>
+                <div class="palette-grid" id="paletteGrid">
+                    <button aria-pressed="true" class="palette" data-palette="0" type="button">
+                        <span class="palette-visual">
+                            <span aria-hidden="true" class="color-swatch" data-color="#B92B32" title="#B92B32">Аа</span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#F5B6C8" title="#F5B6C8"></span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#24191C" title="#24191C"></span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#E9AD59" title="#E9AD59"></span>
+                        </span>
+                        <span class="palette-caption">
+                            <span>
+                                <small>01</small>
+                                Красный манифест
+                            </span>
+                            <span aria-hidden="true" class="palette-check">✓</span>
+                        </span>
+                    </button>
+                    <button aria-pressed="false" class="palette" data-palette="1" type="button">
+                        <span class="palette-visual">
+                            <span aria-hidden="true" class="color-swatch" data-color="#29267D" title="#29267D">Аа</span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#D8ED79" title="#D8ED79"></span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#ABA4EB" title="#ABA4EB"></span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#171631" title="#171631"></span>
+                        </span>
+                        <span class="palette-caption">
+                            <span>
+                                <small>02</small>
+                                Черничный джем
+                            </span>
+                            <span aria-hidden="true" class="palette-check">✓</span>
+                        </span>
+                    </button>
+                    <button aria-pressed="false" class="palette" data-palette="2" type="button">
+                        <span class="palette-visual">
+                            <span aria-hidden="true" class="color-swatch" data-color="#D3DBA4" title="#D3DBA4">Аа</span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#303F29" title="#303F29"></span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#F0B7C7" title="#F0B7C7"></span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#D56839" title="#D56839"></span>
+                        </span>
+                        <span class="palette-caption">
+                            <span>
+                                <small>03</small>
+                                Ботаника
+                            </span>
+                            <span aria-hidden="true" class="palette-check">✓</span>
+                        </span>
+                    </button>
+                    <button aria-pressed="false" class="palette" data-palette="3" type="button">
+                        <span class="palette-visual">
+                            <span aria-hidden="true" class="color-swatch" data-color="#F29B49" title="#F29B49">Аа</span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#42243E" title="#42243E"></span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#DFC5E9" title="#DFC5E9"></span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#A63D25" title="#A63D25"></span>
+                        </span>
+                        <span class="palette-caption">
+                            <span>
+                                <small>04</small>
+                                Апельсиновая типография
+                            </span>
+                            <span aria-hidden="true" class="palette-check">✓</span>
+                        </span>
+                    </button>
+                    <button aria-pressed="false" class="palette" data-palette="4" type="button">
+                        <span class="palette-visual">
+                            <span aria-hidden="true" class="color-swatch" data-color="#ADCBE6" title="#ADCBE6">Аа</span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#652337" title="#652337"></span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#E3C55D" title="#E3C55D"></span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#273D57" title="#273D57"></span>
+                        </span>
+                        <span class="palette-caption">
+                            <span>
+                                <small>05</small>
+                                Голубой час
+                            </span>
+                            <span aria-hidden="true" class="palette-check">✓</span>
+                        </span>
+                    </button>
+                    <button aria-pressed="false" class="palette" data-palette="5" type="button">
+                        <span class="palette-visual">
+                            <span aria-hidden="true" class="color-swatch" data-color="#402820" title="#402820">Аа</span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#F0A99B" title="#F0A99B"></span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#C6CA83" title="#C6CA83"></span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#8A5544" title="#8A5544"></span>
+                        </span>
+                        <span class="palette-caption">
+                            <span>
+                                <small>06</small>
+                                Горький шоколад
+                            </span>
+                            <span aria-hidden="true" class="palette-check">✓</span>
+                        </span>
+                    </button>
+                    <button aria-pressed="false" class="palette" data-palette="6" type="button">
+                        <span class="palette-visual">
+                            <span aria-hidden="true" class="color-swatch" data-color="#E7E65D" title="#E7E65D">Аа</span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#283D9D" title="#283D9D"></span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#E994B5" title="#E994B5"></span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#252526" title="#252526"></span>
+                        </span>
+                        <span class="palette-caption">
+                            <span>
+                                <small>07</small>
+                                Лимонная глава
+                            </span>
+                            <span aria-hidden="true" class="palette-check">✓</span>
+                        </span>
+                    </button>
+                    <button aria-pressed="false" class="palette" data-palette="7" type="button">
+                        <span class="palette-visual">
+                            <span aria-hidden="true" class="color-swatch" data-color="#C8B6DF" title="#C8B6DF">Аа</span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#39263F" title="#39263F"></span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#B8D66D" title="#B8D66D"></span>
+                            <span aria-hidden="true" class="color-swatch" data-color="#65754A" title="#65754A"></span>
+                        </span>
+                        <span class="palette-caption">
+                            <span>
+                                <small>08</small>
+                                Пыльная сирень
+                            </span>
+                            <span aria-hidden="true" class="palette-check">✓</span>
+                        </span>
+                    </button>
+                </div>
+                <div class="color-detail">
+                    <div class="color-example">
+                        <span class="eyebrow">Пример применения / 01</span>
+                        <strong>У каждой истории свой цвет.</strong>
+                        <span class="sample-btn">Акцентный элемент ↗</span>
+                    </div>
+                    <div aria-label="Цвета выбранной палитры" class="color-codes" id="colorCodes">
+                        <button aria-label="Копировать Фон #B92B32" class="code-cell" data-color="#B92B32" type="button">
+                            <span aria-hidden="true" class="color-swatch" data-color="#B92B32"></span>
+                            <b>#B92B32</b>
+                            <small>Фон / копировать</small>
+                        </button>
+                        <button aria-label="Копировать Текст #F5B6C8" class="code-cell" data-color="#F5B6C8" type="button">
+                            <span aria-hidden="true" class="color-swatch" data-color="#F5B6C8"></span>
+                            <b>#F5B6C8</b>
+                            <small>Текст / копировать</small>
+                        </button>
+                        <button aria-label="Копировать Дополнительный #24191C" class="code-cell" data-color="#24191C" type="button">
+                            <span aria-hidden="true" class="color-swatch" data-color="#24191C"></span>
+                            <b>#24191C</b>
+                            <small>Дополнительный / копировать</small>
+                        </button>
+                        <button aria-label="Копировать Акцент #E9AD59" class="code-cell" data-color="#E9AD59" type="button">
+                            <span aria-hidden="true" class="color-swatch" data-color="#E9AD59"></span>
+                            <b>#E9AD59</b>
+                            <small>Акцент / копировать</small>
+                        </button>
+                    </div>
+                </div>
+                <p class="micro">Нажмите на HEX-код, чтобы скопировать его. Для мелкого текста используется читаемый контрастный цвет.</p>
+            </section>
+            <!-- 03. Типографика -->
+            <section class="section" id="type">
+                <div class="section-head">
+                    <div>
+                        <div class="section-number">03 / Типографика</div>
+                        <h2>Характер букв</h2>
+                    </div>
+                    <p class="section-intro">От литературной антиквы до плакатного гротеска. Восемь шрифтов с кириллицей, восемь способов рассказать историю.</p>
+                </div>
+                <div class="font-grid" id="fontGrid">
+                    <button aria-pressed="false" class="font-option" data-font="0" type="button">
+                        <span class="letters">Аа Бб</span>
+                        <span>
+                            <b>Cormorant Garamond</b>
+                            <br/>
+                            <small>Литературная антиква</small>
+                        </span>
+                    </button>
+                    <button aria-pressed="false" class="font-option" data-font="1" type="button">
+                        <span class="letters">Аа Бб</span>
+                        <span>
+                            <b>Prata</b>
+                            <br/>
+                            <small>Контрастная антиква</small>
+                        </span>
+                    </button>
+                    <button aria-pressed="true" class="font-option" data-font="2" type="button">
+                        <span class="letters">Аа Бб</span>
+                        <span>
+                            <b>Yeseva One</b>
+                            <br/>
+                            <small>Декоративная антиква</small>
+                        </span>
+                    </button>
+                    <button aria-pressed="false" class="font-option" data-font="3" type="button">
+                        <span class="letters">Аа Бб</span>
+                        <span>
+                            <b>Lora</b>
+                            <br/>
+                            <small>Мягкая антиква</small>
+                        </span>
+                    </button>
+                    <button aria-pressed="false" class="font-option" data-font="4" type="button">
+                        <span class="letters">Аа Бб</span>
+                        <span>
+                            <b>Unbounded</b>
+                            <br/>
+                            <small>Геометрический гротеск</small>
+                        </span>
+                    </button>
+                    <button aria-pressed="false" class="font-option" data-font="5" type="button">
+                        <span class="letters">Аа Бб</span>
+                        <span>
+                            <b>Dela Gothic One</b>
+                            <br/>
+                            <small>Акцидентный гротеск</small>
+                        </span>
+                    </button>
+                    <button aria-pressed="false" class="font-option" data-font="6" type="button">
+                        <span class="letters">Аа Бб</span>
+                        <span>
+                            <b>Oswald</b>
+                            <br/>
+                            <small>Узкий гротеск</small>
+                        </span>
+                    </button>
+                    <button aria-pressed="false" class="font-option" data-font="7" type="button">
+                        <span class="letters">Аа Бб</span>
+                        <span>
+                            <b>Onest</b>
+                            <br/>
+                            <small>Современный гротеск</small>
+                        </span>
+                    </button>
+                </div>
+                <div class="type-tester">
+                    <div class="type-controls">
+                        <div class="panel-label">
+                            <span>Проба шрифта</span>
+                            <span>Аа</span>
+                        </div>
+                        <div class="field">
+                            <label for="previewText">Ваш текст</label>
+                            <textarea id="previewText" maxlength="180" rows="3">У каждой истории есть свой читатель</textarea>
+                        </div>
+                        <div class="field">
+                            <div class="range-line">
+                                <label for="fontSize">Размер текста</label>
+                                <output for="fontSize" id="sizeValue">72 px</output>
+                            </div>
+                            <input id="fontSize" max="100" min="24" step="2" type="range" value="72"/>
+                        </div>
+                        <p class="micro">Выбранный шрифт и размер влияют на заголовки макетов. Размер адаптируется к их формату.</p>
+                    </div>
+                    <div class="type-preview">
+                        <div class="eyebrow" id="activeFontLabel">Yeseva One / Кириллица</div>
+                        <div class="type-preview-text" id="typePreview">У каждой истории есть свой читатель</div>
+                        <div class="micro">А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я</div>
+                    </div>
+                </div>
+            </section>
+            <!-- 04. Макеты, итог и печать -->
+            <section class="section" id="application">
+                <div class="section-head">
+                    <div>
+                        <div class="section-number">04 / Применение</div>
+                        <h2>От идеи к форме</h2>
+                    </div>
+                    <p class="section-intro">Один бренд, два носителя. Выберите композицию и посмотрите, как палитра и типографика работают вместе.</p>
+                </div>
+                <div class="print-only" id="printSummary">
+                    <h2>Между строк</h2>
+                    <p>Независимое книжное издательство</p>
+                    <p>У каждой истории есть свой читатель</p>
+                    <p>Аудитория: Студенты от 18 до 25 лет</p>
+                    <p>Цель: Знакомить читателей с новыми произведениями и авторами</p>
+                    <p>Характер: Интеллектуальный, смелый, творческий</p>
+                    <p>Палитра: Красный манифест</p>
+                    <p>Шрифт: Yeseva One / 72 px</p>
+                    <p>Композиция: Типографическая</p>
+                    <div class="print-swatches">
+                        <div class="print-swatch">
+                            <i aria-hidden="true" class="color-swatch" data-color="#B92B32"></i>
+                            <span>#B92B32 / Фон</span>
+                        </div>
+                        <div class="print-swatch">
+                            <i aria-hidden="true" class="color-swatch" data-color="#F5B6C8"></i>
+                            <span>#F5B6C8 / Текст</span>
+                        </div>
+                        <div class="print-swatch">
+                            <i aria-hidden="true" class="color-swatch" data-color="#24191C"></i>
+                            <span>#24191C / Дополнительный</span>
+                        </div>
+                        <div class="print-swatch">
+                            <i aria-hidden="true" class="color-swatch" data-color="#E9AD59"></i>
+                            <span>#E9AD59 / Акцент</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="layout-bar">
+                    <span>Композиция</span>
+                    <button aria-pressed="true" class="layout-btn" data-layout="type" type="button">01 Типографическая</button>
+                    <button aria-pressed="false" class="layout-btn" data-layout="modular" type="button">02 Модульная</button>
+                </div>
+                <div class="mockups">
+                    <div>
+                        <div class="mockup-label">
+                            <span>01 / Постер</span>
+                            <span>Формат A</span>
+                        </div>
+                        <div class="mockup-stage">
+                            <div class="artwork poster">
+                                <div class="art-top">Независимое издательство</div>
+                                <div class="art-title brand-name">Между строк</div>
+                                <div aria-hidden="true" class="art-shape">
+                                    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 50 50">
+                                        <path d="M4 10h42M4 17h30M4 24h42M4 31h22M4 38h42"></path>
+                                    </svg>
+                                </div>
+                                <div class="art-slogan brand-slogan">У каждой истории есть свой читатель</div>
+                                <div class="art-foot">Литература / Культура / Искусство</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="mockup-label">
+                            <span>02 / Карточка для соцсетей</span>
+                            <span>Формат 1:1</span>
+                        </div>
+                        <div class="mockup-stage">
+                            <div class="artwork social">
+                                <div class="art-top">Независимое издательство</div>
+                                <div class="art-title brand-name">Между строк</div>
+                                <div aria-hidden="true" class="art-shape">
+                                    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 50 50">
+                                        <path d="M4 10h42M4 17h30M4 24h42M4 31h22M4 38h42"></path>
+                                    </svg>
+                                </div>
+                                <div class="art-slogan brand-slogan">У каждой истории есть свой читатель</div>
+                                <div class="art-foot">Открывай новые истории</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="result">
+                    <div>
+                        <h3>Ваш брендбук готов.</h3>
+                        <p id="selectionSummary">Красный манифест / Yeseva One / Типографическая</p>
+                        <p>Настройки хранятся только в этом браузере. Ссылка не передаёт их другим пользователям. PDF сохраняется в диалоге печати.</p>
+                        <p class="status" id="storageStatus" role="status">Сохранение настроек станет доступно после подключения JavaScript.</p>
+                    </div>
+                    <div class="result-actions">
+                        <button class="secondary" id="reset" type="button">Сбросить</button>
+                        <button class="primary" id="pdf" type="button">Печать / PDF ↗</button>
+                    </div>
+                </div>
+            </section>
+            <!-- Подвал -->
+            <footer class="footer">
+                <span>Между строк / Учебный проект</span>
+                <span>Визуальный прототип · Издание 01</span>
+            </footer>
+        </main>
+        <div class="toast" id="toast" role="status"></div>
+        <!-- Подключение JavaScript после создания файлов -->
+        <script src="js/main.js" type="module"></script>
+    </body>
+</html>

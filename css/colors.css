@@ -1,0 +1,200 @@
+/* Цветовые палитры и предпросмотр */
+
+.palette-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 12px;
+}
+
+.palette {
+    border: 1px solid var(--rule);
+    background: transparent;
+    text-align: left;
+    padding: 0;
+    min-width: 0;
+    position: relative;
+}
+
+.palette[aria-pressed=true] {
+    border: 2px solid var(--ink);
+}
+
+.palette[aria-pressed=true] .palette-caption {
+    padding: 10px 10px 11px;
+}
+
+.palette:hover {
+    border-color: var(--ink);
+}
+
+.palette-visual {
+    height: 110px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+.palette-visual span:first-child {
+    grid-row: span 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font: 36px Georgia,serif;
+    letter-spacing: -.1em;
+}
+
+.palette-visual span:nth-child(2) {
+    grid-column: span 2;
+}
+
+.palette-caption {
+    padding: 11px 11px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    min-height: 56px;
+}
+
+.palette-caption small {
+    font-size: 10px;
+    color: var(--muted);
+    font-weight: 400;
+    display: block;
+}
+
+.palette-check {
+    font-size: 17px;
+    visibility: hidden;
+}
+
+.palette[aria-pressed=true] .palette-check {
+    visibility: visible;
+}
+
+.color-detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.color-example {
+    background: var(--bg);
+    color: var(--fg);
+    padding: 24px;
+    min-height: 215px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.color-example .eyebrow {
+    color: var(--small);
+}
+
+.color-example strong {
+    font-family: var(--face);
+    font-weight: 400;
+    font-size: clamp(27px,4vw,57px);
+    line-height: 1.07;
+    overflow-wrap: anywhere;
+}
+
+.sample-btn {
+    align-self: start;
+    background: var(--accent);
+    color: var(--onaccent);
+    padding: 9px 15px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.color-codes {
+    border: 1px solid var(--rule);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.code-cell {
+    background: transparent;
+    border: 0;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    padding: 15px;
+    min-width: 0;
+}
+
+.code-cell:nth-child(odd) {
+    border-right: 1px solid var(--rule);
+}
+
+.code-cell:nth-child(-n+2) {
+    border-bottom: 1px solid var(--rule);
+}
+
+.code-cell span {
+    height: 22px;
+    width: 42px;
+    border: 1px solid #0002;
+}
+
+.code-cell b {
+    font-size: 13px;
+}
+
+.code-cell small {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* Цвета статических образцов из index.html */
+.color-swatch[data-color="#171631"] { background-color: #171631; }
+.color-swatch[data-color="#24191C"] { background-color: #24191C; }
+.color-swatch[data-color="#252526"] { background-color: #252526; }
+.color-swatch[data-color="#273D57"] { background-color: #273D57; }
+.color-swatch[data-color="#283D9D"] { background-color: #283D9D; }
+.color-swatch[data-color="#29267D"] { background-color: #29267D; }
+.color-swatch[data-color="#303F29"] { background-color: #303F29; }
+.color-swatch[data-color="#39263F"] { background-color: #39263F; }
+.color-swatch[data-color="#402820"] { background-color: #402820; }
+.color-swatch[data-color="#42243E"] { background-color: #42243E; }
+.color-swatch[data-color="#652337"] { background-color: #652337; }
+.color-swatch[data-color="#65754A"] { background-color: #65754A; }
+.color-swatch[data-color="#8A5544"] { background-color: #8A5544; }
+.color-swatch[data-color="#A63D25"] { background-color: #A63D25; }
+.color-swatch[data-color="#ABA4EB"] { background-color: #ABA4EB; }
+.color-swatch[data-color="#ADCBE6"] { background-color: #ADCBE6; }
+.color-swatch[data-color="#B8D66D"] { background-color: #B8D66D; }
+.color-swatch[data-color="#B92B32"] { background-color: #B92B32; }
+.color-swatch[data-color="#C6CA83"] { background-color: #C6CA83; }
+.color-swatch[data-color="#C8B6DF"] { background-color: #C8B6DF; }
+.color-swatch[data-color="#D3DBA4"] { background-color: #D3DBA4; }
+.color-swatch[data-color="#D56839"] { background-color: #D56839; }
+.color-swatch[data-color="#D8ED79"] { background-color: #D8ED79; }
+.color-swatch[data-color="#DFC5E9"] { background-color: #DFC5E9; }
+.color-swatch[data-color="#E3C55D"] { background-color: #E3C55D; }
+.color-swatch[data-color="#E7E65D"] { background-color: #E7E65D; }
+.color-swatch[data-color="#E994B5"] { background-color: #E994B5; }
+.color-swatch[data-color="#E9AD59"] { background-color: #E9AD59; }
+.color-swatch[data-color="#F0A99B"] { background-color: #F0A99B; }
+.color-swatch[data-color="#F0B7C7"] { background-color: #F0B7C7; }
+.color-swatch[data-color="#F29B49"] { background-color: #F29B49; }
+.color-swatch[data-color="#F5B6C8"] { background-color: #F5B6C8; }
+
+/* Цвет букв на первой плашке каждой палитры */
+.palette[data-palette="0"] .color-swatch:first-child { color: #F5B6C8; }
+.palette[data-palette="1"] .color-swatch:first-child { color: #D8ED79; }
+.palette[data-palette="2"] .color-swatch:first-child { color: #303F29; }
+.palette[data-palette="3"] .color-swatch:first-child { color: #42243E; }
+.palette[data-palette="4"] .color-swatch:first-child { color: #652337; }
+.palette[data-palette="5"] .color-swatch:first-child { color: #F0A99B; }
+.palette[data-palette="6"] .color-swatch:first-child { color: #283D9D; }
+.palette[data-palette="7"] .color-swatch:first-child { color: #39263F; }
+
+.code-cell:hover { background: #ece8de; }

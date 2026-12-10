@@ -1,0 +1,221 @@
+/* Макеты, две композиции и итоговый брендбук */
+
+.layout-bar {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.layout-bar>span {
+    font-size: 12px;
+    font-weight: 600;
+    margin-right: 18px;
+}
+
+.layout-btn {
+    padding: 10px 16px;
+    border: 1px solid var(--ink);
+    background: transparent;
+    font-size: 12px;
+}
+
+.layout-btn+ .layout-btn {
+    border-left: 0;
+}
+
+.layout-btn[aria-pressed=true] {
+    background: var(--ink);
+    color: var(--paper);
+}
+
+.mockups {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.mockup-stage {
+    background: #e8e4d9;
+    border: 1px solid var(--rule);
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 0;
+}
+
+.mockup-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: var(--muted);
+    margin: 0 0 9px;
+}
+
+.artwork {
+    width: 100%;
+    max-width: 350px;
+    aspect-ratio: .707;
+    background: var(--bg);
+    color: var(--fg);
+    display: flex;
+    flex-direction: column;
+    padding: clamp(12px, 2vw, 22px);
+    overflow: hidden;
+    position: relative;
+    container-type: inline-size;
+    box-shadow: 4px 7px 13px #0001;
+}
+
+.artwork.social {
+    aspect-ratio: 1;
+    max-width: 410px;
+}
+
+.artwork .art-top {
+    font-size: clamp(8px,2.8cqw,12px);
+    letter-spacing: .1em;
+    color: var(--small);
+    padding-bottom: 3%;
+    border-bottom: 1px solid currentColor;
+}
+
+.artwork .art-title {
+    font-family: var(--face);
+    font-size: clamp(13px,calc(15cqw * var(--art-scale)),22cqw);
+    font-weight: 400;
+    letter-spacing: -.05em;
+    line-height: 1;
+    overflow-wrap: anywhere;
+    margin-top: 9%;
+    z-index: 1;
+}
+
+.artwork .art-shape {
+    width: 38%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--accent);
+    color: var(--onaccent);
+    align-self: flex-end;
+    margin: auto 5% auto 0;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+}
+
+.art-shape svg {
+    width: 54%;
+    height: 54%;
+}
+
+.artwork .art-slogan {
+    font-size: clamp(9px,3.8cqw,15px);
+    color: var(--small);
+    border-top: 1px solid currentColor;
+    padding-top: 5%;
+    overflow-wrap: anywhere;
+}
+
+.artwork .art-foot {
+    font-size: clamp(7px,2.5cqw,10px);
+    color: var(--small);
+    letter-spacing: .08em;
+    margin-top: 4%;
+}
+
+.artwork.social .art-title {
+    font-size: clamp(13px,calc(13cqw * var(--art-scale)),19cqw);
+    margin-top: 5%;
+}
+
+.artwork.social .art-shape {
+    width: 23%;
+    margin-right: 2%;
+}
+
+.artwork.modular {
+    background: var(--fg);
+    color: var(--bookink);
+    gap: 2%;
+    padding: 4%;
+}
+
+.artwork.modular .art-top {
+    background: var(--other);
+    color: var(--onother);
+    padding: 4%;
+    border: 0;
+}
+
+.artwork.modular .art-title {
+    background: var(--bg);
+    color: var(--fg);
+    padding: 5%;
+    margin: 0;
+    flex: 1;
+    display: grid;
+    align-content: center;
+}
+
+.artwork.modular .art-shape {
+    width: 100%;
+    height: 20%;
+    aspect-ratio: auto;
+    border-radius: 0;
+    margin: 0;
+    align-self: stretch;
+}
+
+.artwork.modular .art-shape svg {
+    height: 80%;
+    width: auto;
+}
+
+.artwork.modular .art-slogan {
+    background: var(--other);
+    color: var(--onother);
+    border: 0;
+    padding: 4%;
+}
+
+.artwork.modular .art-foot {
+    display: none;
+}
+
+.result {
+    margin-top: 36px;
+    border: 1px solid var(--ink);
+    padding: 22px 24px;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 20px;
+    align-items: center;
+    background: #fffdf6;
+}
+
+.result h3 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: -.05em;
+    font-weight: 600;
+}
+
+.result p {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.result-actions {
+    display: flex;
+    justify-content: end;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.layout-btn:hover:not([aria-pressed="true"]) { background: #e8e4d9; }
+.artwork .art-top, .artwork .art-foot { overflow-wrap: anywhere; }
