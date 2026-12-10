@@ -1,0 +1,106 @@
+/* Стили для печати в PDF */
+
+@page {
+    size: A4;
+    margin: 13mm;
+}
+
+@media print {
+    body {
+        background: white;
+        color: black;
+        font-size: 10pt;
+    }
+
+    .masthead,.edition,.hero,.section:not(#application),.footer,.layout-bar,.section-intro,.result,.toast,.mockup-label {
+        display: none !important;
+    }
+
+    .wrap {
+        max-width: none;
+        padding: 0;
+    }
+
+    .section {
+        padding: 0;
+        border: 0;
+    }
+
+    .section-head {
+        display: none;
+    }
+
+    .print-only {
+        display: block !important;
+    }
+
+    .print-only h1, .print-only h2 {
+        font-size: 28pt;
+        letter-spacing: normal;
+        line-height: 1.1;
+        margin: 0 0 6mm;
+    }
+
+    .print-only p {
+        margin: 2mm 0;
+    }
+
+    .print-only .print-swatches {
+        display: flex;
+        margin: 4mm 0 6mm;
+        gap: 3mm;
+    }
+
+    .print-swatch {
+        display: flex;
+        flex-direction: column;
+        gap: 1mm;
+        font-size: 9pt;
+    }
+
+    .print-swatch i {
+        width: 29mm;
+        height: 12mm;
+        border: 1px solid #ddd;
+    }
+
+    .mockups {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6mm;
+        break-inside: avoid;
+    }
+
+    .mockup-stage {
+        background: transparent;
+        border: 0;
+        padding: 0;
+    }
+
+    .artwork {
+        max-width: 100%;
+        box-shadow: none;
+    }
+
+    .artwork.social {
+        max-width: 100%;
+    }
+
+    * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .artwork .art-title {
+        font-size: clamp(12px,calc(14cqw * var(--art-scale)),20cqw);
+    }
+}
+
+@media print {
+    .print-swatches { flex-wrap: wrap; }
+    .print-swatch { break-inside: avoid; }
+    .mockup-label { display: flex !important; color: black; }
+    .artwork { padding: 5mm; }
+    .artwork.modular { padding: 3mm; }
+    .print-only { break-inside: avoid; }
+}

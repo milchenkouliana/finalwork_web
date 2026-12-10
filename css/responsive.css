@@ -1,0 +1,239 @@
+/* Адаптация для планшетов, телефонов и уменьшенного движения */
+
+@media screen and (max-width:900px) {
+    .wrap {
+        padding: 0 28px;
+    }
+
+    .nav {
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 390px;
+    }
+
+    .hero-left {
+        padding: 25px;
+    }
+
+    .hero-art {
+        min-height: 300px;
+    }
+
+    .section {
+        padding: 48px 0;
+    }
+
+    .palette-grid,.font-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .mockup-stage {
+        padding: 16px;
+    }
+
+    .section-head {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .section-intro {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width:620px) {
+    .wrap {
+        padding: 0 16px;
+    }
+
+    .head {
+        height: auto;
+        min-height: 62px;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding-top: 12px;
+        padding-bottom: 10px;
+    }
+
+    .wordmark {
+        font-size: 18px;
+    }
+
+    .head-action {
+        padding: 7px 10px;
+    }
+
+    .nav {
+        order: 3;
+        justify-content: space-between;
+        width: 100%;
+        gap: 8px;
+        font-size: 11px;
+    }
+
+    .edition {
+        font-size: 9px;
+        letter-spacing: .07em;
+        padding-top: 16px;
+    }
+
+    .hero {
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+    }
+
+    .hero-left {
+        padding: 20px;
+        min-height: 300px;
+    }
+
+    .hero-title {
+        font-size: clamp(48px,14vw,85px);
+        margin: 20px 0;
+    }
+
+    .hero-bottom {
+        font-size: 13px;
+    }
+
+    .hero-art {
+        border-left: 0;
+        border-top: 1px solid color-mix(in srgb,var(--fg) 45%,transparent);
+        min-height: 240px;
+    }
+
+    .book {
+        width: 30%;
+        max-width: 130px;
+        padding: 8px;
+    }
+
+    .book-name {
+        font-size: 22px;
+    }
+
+    .book.second {
+        transform: translate(35px,10px) rotate(12deg);
+    }
+
+    .hero-art:before {
+        width: 220px;
+        height: 220px;
+        right: -40px;
+        top: -55px;
+    }
+
+    .section {
+        padding: 36px 0;
+    }
+
+    .section-head {
+        display: block;
+        margin-bottom: 20px;
+    }
+
+    .section h2 {
+        font-size: 42px;
+    }
+
+    .section-intro {
+        margin: 12px 0 0;
+    }
+
+    .brief-grid,.color-detail,.type-tester,.mockups,.result {
+        grid-template-columns: 1fr;
+    }
+
+    .brief-grid {
+        gap: 20px;
+    }
+
+    .brief-story>p {
+        font-size: 20px;
+    }
+
+    .edit-panel,.type-controls,.result {
+        padding: 16px;
+    }
+
+    .palette-visual {
+        height: 85px;
+    }
+
+    .palette-caption {
+        font-size: 11px;
+        min-height: 59px;
+    }
+
+    .font-option {
+        min-height: 110px;
+    }
+
+    .font-option .letters {
+        font-size: 26px;
+    }
+
+    .type-controls {
+        border-right: 0;
+        border-bottom: 1px solid var(--ink);
+    }
+
+    .type-preview {
+        padding: 17px;
+        min-height: 220px;
+    }
+
+    .type-preview-text {
+        font-size: clamp(20px,var(--size),58px);
+    }
+
+    .layout-bar {
+        gap: 0;
+    }
+
+    .layout-bar>span {
+        width: 100%;
+        margin-bottom: 8px;
+    }
+
+    .layout-btn {
+        padding: 9px 12px;
+    }
+
+    .result-actions {
+        justify-content: start;
+    }
+
+    .footer {
+        flex-direction: column;
+    }
+
+    .artwork {
+        padding: 6%;
+    }
+
+    .mockup-stage {
+        padding: 18px;
+    }
+
+    html {
+        scroll-padding-top: 115px;
+    }
+}
+
+@media (prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+@media screen and (max-width: 380px) {
+    .nav { flex-wrap: wrap; justify-content: flex-start; }
+    .section h2 { font-size: 34px; overflow-wrap: anywhere; }
+    .facts div { grid-template-columns: 90px minmax(0, 1fr); }
+    .palette-caption { overflow-wrap: anywhere; }
+    .layout-btn { flex: 1; }
+    .type-preview-text { font-size: min(var(--size), 48px); }
+}
